@@ -1,0 +1,3 @@
+[submodule "Sub-module"]
+	path = Sub-module
+	url = https://github.com/Ostap8848/Sub-module
